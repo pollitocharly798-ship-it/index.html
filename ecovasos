@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoVasos - Página creada por Nayeli</title>
+
+<style>
+body {
+  font-family: "Trebuchet MS", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #ffeef8;
+  color: #333;
+}
+
+/* Encabezado */
+#header {
+  background-color: #ff80ab;
+  color: white;
+  text-align: center;
+  padding: 40px 0;
+  letter-spacing: 1px;
+}
+
+#header h1 {
+  margin: 0;
+  font-size: 2.3em;
+}
+
+/* Menú */
+#nav {
+  background-color: #f06292;
+  text-align: center;
+  padding: 10px 0;
+}
+
+#nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+#nav a:hover {
+  text-decoration: underline;
+}
+
+/* Secciones */
+#section1, #section2 {
+  background-color: white;
+  margin: 25px auto;
+  padding: 20px;
+  width: 85%;
+  border-radius: 10px;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+}
+
+#section1 h2, #section2 h2 {
+  color: #d81b60;
+}
+
+p {
+  font-size: 1.1em;
+  line-height: 1.5;
+}
+
+/* Pie de página */
+#footer {
+  background-color: #ec407a;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9em;
+  margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="header">
+  <h1>EcoVasos 🌷</h1>
+  <p>Hecho con amor y cuidado por el planeta</p>
+</div>
+
+<div id="nav">
+  <a href="#section1">Productos</a>
+  <a href="#section2">Beneficios</a>
+</div>
+
+<div id="section1">
+  <h2>Nuestros Productos</h2>
+  <p>EcoVasos tiene vasos y platos coloridos, reutilizables y hechos con materiales que no dañan al medio ambiente. Son ideales para fiestas, picnics o el día a día.</p>
+</div>
+
+<div id="section2">
+  <h2>Beneficios</h2>
+  <p>Con EcoVasos ayudamos a reducir la contaminación y promovemos el cuidado del planeta. Cada producto está pensado para inspirar un cambio positivo.</p>
+</div>
+
+<div id="footer">
+  <p>© 2025 EcoVasos | Creado por Nayeli 🌸</p>
+</div>
+
+</body>
+</html>
